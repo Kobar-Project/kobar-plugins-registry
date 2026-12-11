@@ -41,7 +41,7 @@
       },
       "defaultSize": "icon"
     },
-    "downloads": 2
+    "downloads": 3
   },
   {
     "id": "com.kobar.calculator.plugin",
@@ -125,7 +125,7 @@
       }
     },
     "apiVersion": "1.0.0",
-    "downloads": 12
+    "downloads": 13
   },
   {
     "id": "kobar-colorpicker-plugin",
@@ -167,7 +167,7 @@
       }
     },
     "apiVersion": "1.0.0",
-    "downloads": 2
+    "downloads": 3
   },
   {
     "id": "focus-mode-plugin",
@@ -506,7 +506,7 @@
       }
     },
     "apiVersion": "1.0.0",
-    "downloads": 14
+    "downloads": 15
   },
   {
     "id": "eedali-emoji-picker",
