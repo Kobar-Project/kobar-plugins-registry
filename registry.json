@@ -83,7 +83,7 @@
       }
     },
     "apiVersion": "1.0.0",
-    "downloads": 7
+    "downloads": 8
   },
   {
     "id": "com.kobar.clipboardmanager",
@@ -125,7 +125,7 @@
       }
     },
     "apiVersion": "1.0.0",
-    "downloads": 14
+    "downloads": 15
   },
   {
     "id": "kobar-colorpicker-plugin",
@@ -432,7 +432,7 @@
       },
       "defaultSize": "icon"
     },
-    "downloads": 4
+    "downloads": 5
   },
   {
     "id": "snippetvault-plugin",
@@ -506,7 +506,7 @@
       }
     },
     "apiVersion": "1.0.0",
-    "downloads": 15
+    "downloads": 16
   },
   {
     "id": "eedali-emoji-picker",
